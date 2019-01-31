@@ -5,4 +5,4 @@
 
 |Sl no.|Application|Images|Electronic Components Used|Principle Identified|Mechanical Components Used|Principle Identified|Links|
 |------|-----------|------|--------------------------|--------------------|--------------------------|--------------------------------|-----|
-|1|Military Purpose|![](https://www.google.com/url?sa=i&source=images&cd=&cad=rja&uact=8&ved=2ahUKEwjurqLfwJfgAhVBuY8KHZVaAWQQjRx6BAgBEAU&url=https%3A%2F%2Fwww.elprocus.com%2Frobots-in-military-a-spying-robot%2F&psig=AOvVaw0icceQt1x09JQugaFLSSW3&ust=1549006405021766) |
+|1|Military Purpose - Unmanned Ground Vehicle|![](https://upload.wikimedia.org/wikipedia/commons/9/90/Gladiator_RSTA.jpg)|a)ARDUINO MICROCONTROLLER  b)ZIGBEE RADIO MODEM      c)78XX ICS    d)ELECTROMAGNETIC COMPASS    e)MODULE GPS RECIEVER SYSTEM    f)H-BRIDGE    g)LITHIUM POLYMER BATTERY    h)FTDI CHIP   i)WEBCAM   j) 2X RELAY BOARD IR SENSORS   k)NICKEL-CADMIUM BATTERY |
