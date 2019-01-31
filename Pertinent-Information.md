@@ -5,4 +5,4 @@
 
 |Sl no.|Application|Images|Electronic Components Used|Principle Identified|Mechanical Components Used|Principle Identified|Links|
 |------|-----------|------|--------------------------|--------------------|--------------------------|--------------------------------|-----|
-
+|1|Military Purpose|![](https://www.google.com/url?sa=i&source=images&cd=&cad=rja&uact=8&ved=2ahUKEwjurqLfwJfgAhVBuY8KHZVaAWQQjRx6BAgBEAU&url=https%3A%2F%2Fwww.elprocus.com%2Frobots-in-military-a-spying-robot%2F&psig=AOvVaw0icceQt1x09JQugaFLSSW3&ust=1549006405021766) |
