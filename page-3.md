@@ -1,1 +1,3 @@
+# house automation
+
 |03|general purpose-house automation|![](https://www.engineersgarage.com/sites/default/files/Gesture_based_home_automation_0.JPG)![](https://www.engineersgarage.com/sites/default/files/GESTURE_HA_BLCK.jpg)|a)ARDUINO UNO B)5 MM LED C)TWO 10K OHM PRESET D)12 V RELAY E)TRANSISTOR F)APDS-9960 GESTURE SENSOR|the gesture sensor turns on or turns off the appliances by hovering the finger over gesture module|a)TWO PIN PLUG B)7805 AND 7812 VOLTAGE REGULATORS C)BULB HOLDERS|to connect the home appliances of the house to the setup|a)https://youtu.be/KuZwqudkzMY b)https://www.youtube.com/watch?v=H-hxIlTmsbc
