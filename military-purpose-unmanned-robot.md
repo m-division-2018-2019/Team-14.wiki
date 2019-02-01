@@ -1,1 +1,5 @@
-# 
+##  Military purpose unmanned robot
+|components used|images|fuctions|
+|---------------|------|--------|
+|1)Arduino microcontroller|![](https://cdn.sparkfun.com/assets/9/1/e/4/8/515b4656ce395f8a38000000.png) |Arduino is an electronic component which is widely used nowadays.It is an opensource platform used in electronic projects.Arduino is basically a microcontroller.It has both physical programmable circiut board(microcontroller) and a piece of software or IDE which is used to write the program to our computer so that the microcontroller works accordingly|
+|2)Zigbee radio modem|![](https://sc01.alicdn.com/kf/HTB11Pn5jpcJL1JjSZFOq6AWlXXaB/H7960-zigbee-wifi-router-Good-Quality-M2M.jpg_300x300.jpg)|Radio modems transfer data wirelessly across a range of up to tens of kilometres. Using radio modems is a modern way to create Private Radio Networks (PRN). Private radio networks are used in critical industrial applications, when real-time data communication is needed. Radio modems enable user to be independent of telecommunication or satellite network operators.|
