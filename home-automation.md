@@ -7,4 +7,5 @@
 |TRANSISTORS|![](https://cdn-shop.adafruit.com/1200x900/976-01.jpg)|it regulates the current and voltage flow in the system|
 |two pin plug|![](https://2.imimg.com/data2/RY/UD/MY-3243762/two-pin-cord-500x500.jpg)|since there is no requirement of grounding these plugs are solely used for that purpose|
 |7805 and 7812 voltage regulators|![](https://i.ytimg.com/vi/vxC_LdxA_X8/maxresdefault.jpg)|to maintain a constant voltage level|
+|APDS 9960|![](https://www.makerfabs.com/image/cache/makerfabs/Gesture%20Recognition%20APDS-9960%20Breakout/Gesture%20Recognition%20APDS-9960%20Breakout_11-1000x750.jpg)|it is a five pin sensor for voltage input,grounding,data input and time lapse between the gestures|
 |bulb holders|![](https://4.imimg.com/data4/OR/DA/MY-28648053/bulb-holder-500x500.jpg)|to connect the electrical bulbs|
