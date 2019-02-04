@@ -57,7 +57,7 @@
 |Robotic arm frame|![](https://alexngai.files.wordpress.com/2012/01/3d-arm-frame-render-hq-blue.jpg?w=545&h=431)|It is the mechanical arm which is programmable with the similar function of the human arm.|
 |L293D motor driver|![](https://cdn.storehippo.com/s/59c9e4669bd3e7c70c5f5e6c/ms.products/59f1da3e4c095b0e6fd3984b/images/59f1da3e4c095b0e6fd3984c/59f1da2fa66bc71e6ff3385a/59f1da2fa66bc71e6ff3385a-1024x1024.jpg)|It is the typical motor or the motor driver ic which can control the dc motor in either direction.It is a 16pin IC which can control two DCs simultaneously.|
 
-##  An interactive astronaut gesture
+## An interactive astronaut robot system with gesture control
 |components|image|function|
 |---------|-----|--------|
 |Aurdino|![](https://upload.wikimedia.org/wikipedia/commons/7/71/Arduino-uno-perspective-transparent.png)|It is micro controller .It has 14 i/o pins.It is used for programming.This contains all the support needed for the microntroller|
