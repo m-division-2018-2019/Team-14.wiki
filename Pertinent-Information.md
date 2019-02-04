@@ -46,5 +46,16 @@
 |750K OHMS RESISTOR|![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQHl_14pRg0l_5omCl6C-g2izz16M_cTAj8imPaAAT-ImjD82tG)|The main function of resistors in a circuit is to control the flow of current to other components.  If too much current flows through any device it may get  destroyed. So a resistor is used to limit the current.|
 |LED|![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTke307fP4g3ec65uIPFHKK9UPmnqWpXZ8CRt_u_hOW9PZAdkUR)|A light-emitting diode (LED) is a semiconductor light source that emits light when current flows through it.It is used in the circuit to check whether the current is circuit is in on or off condition.|
 
+### Robotic Arm.
+|Components used|image|functions|
+|---------------|-----|---------|
+|Arduino uno|![](https://upload.wikimedia.org/wikipedia/commons/7/71/Arduino-uno-perspective-transparent.png)|It is a micro controller.It has 14 i/o pins. it is used for the programming.It also contains all the support needed for the micro controller|
+|Flex sensor|![](https://cdn.sparkfun.com/r/500-500/assets/parts/4/6/2/6/10264-01.jpg)|It is variable resistor,this sensor's resistance increases as the body of the component bends|
+|Glove|![](https://cdn.instructables.com/F9N/VKEE/JHKU6AX0/F9NVKEEJHKU6AX0.LARGE.jpg?auto=webp&width=933)|It is to put the controller hand,on which the flex sensors are glued moving the fingers bends the flex sensor|
+|RF 433 MHz transmitter and receiver module|![](https://www.xcluma.com/image/cache/catalog/products/433%20Mhz%20RF%20TRANSMITTER%20+%20RECEIVER%20MODULE%20LINK%20KIT%20for%20ARDUINO%20OTHERS%20MC-800x800.JPG)|These transmitter and receiver are used to transmit and receive the data.These are used because of its high volume application than the IR.RF signals can even travel in the transmitter and receiver even when there is obstruction.|
+|Servo motor|![](https://www.elprocus.com/wp-content/uploads/2013/06/Servo-Motor-2.jpg)|The function of the servo motor is to receive the controll signal that represents the shaft position and then to apply the power to dc motor until its shaft turns to that position|
+|Robotic arm frame|![](https://alexngai.files.wordpress.com/2012/01/3d-arm-frame-render-hq-blue.jpg?w=545&h=431)|It is the mechanical arm which is programmable with the similar function of the human arm.|
+|L293D motor driver|![](https://cdn.storehippo.com/s/59c9e4669bd3e7c70c5f5e6c/ms.products/59f1da3e4c095b0e6fd3984b/images/59f1da3e4c095b0e6fd3984c/59f1da2fa66bc71e6ff3385a/59f1da2fa66bc71e6ff3385a-1024x1024.jpg)|It is the typical motor or the motor driver ic which can control the dc motor in either direction.It is a 16pin IC which can control two DCs simultaneously.|
+
 
 
