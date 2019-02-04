@@ -1,9 +1,9 @@
 ## Medical purpose-gesture recognition system for physically challenged person
 |components used|images|fuctions|
 |---------------|------|--------|
-|ARDUINO NANO|![](http://www.alselectro.com/images/nano1.jpg)|The Arduino Nano is a small, complete, and breadboard-friendly board. |
-|434 MHz RF TRANSMITTER|![](http://halx.co.uk/images/detailed/0/rf434_pair_front.jpg)|_____________|
-|HT-12E ENCODER IC |![](https://www.engineersgarage.com/sites/default/files/HT12E_0.jpg)|It is used in remote control system applications. It is mainly used in interfacing RF and infrared circuits. The chosen pair of encoder/decoder should have same number of addresses and data format.|
-|MPU6050 ACCCELEROMETER/GRYOSCOPE SENSOR |![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR93fYqLgXnJYRU8SEeKKuz_Stkaj9xjixB2T9FWxZFq356aMtU)|_________________________________________|
-|750K OHMS RESISTOR|![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQHl_14pRg0l_5omCl6C-g2izz16M_cTAj8imPaAAT-ImjD82tG)|_______________________________|
-|LED|![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTke307fP4g3ec65uIPFHKK9UPmnqWpXZ8CRt_u_hOW9PZAdkUR)|
+|ARDUINO NANO|![](http://www.alselectro.com/images/nano1.jpg)|The Arduino Nano is a small, complete, and breadboard-friendly board.It is micro controller which  is used for programming.This contains all the support needed for the microntroller |
+|434 MHz RF TRANSMITTER|![](http://halx.co.uk/images/detailed/0/rf434_pair_front.jpg)|The transmitter operates at a frequency of 434 MHz.  An RF transmitter receives serial data and transmits it wirelessly through RF through its antenna connected at pin4.|
+|HT-12E ENCODER IC |![](https://www.engineersgarage.com/sites/default/files/HT12E_0.jpg)|HT12E is a 212 series encoder Integrated Circuit for remote control applications. It is commonly used for radio frequency (RF) applications. By using the paired HT12E encoder and HT12D decoder we can easily transmit and receive 12 bits of parallel data serially.|
+|MPU6050 ACCCELEROMETER/GRYOSCOPE SENSOR |![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR93fYqLgXnJYRU8SEeKKuz_Stkaj9xjixB2T9FWxZFq356aMtU)|It is a device used to measures the angular rotational velocity and it is also used to compute motion processing algorithms.|
+|750K OHMS RESISTOR|![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQHl_14pRg0l_5omCl6C-g2izz16M_cTAj8imPaAAT-ImjD82tG)|The main function of resistors in a circuit is to control the flow of current to other components.  If too much current flows through any device it may get  destroyed. So a resistor is used to limit the current.|
+|LED|![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTke307fP4g3ec65uIPFHKK9UPmnqWpXZ8CRt_u_hOW9PZAdkUR)|A light-emitting diode (LED) is a semiconductor light source that emits light when current flows through it.It is used in the circuit to check whether the current is circuit is in on or off condition.|
