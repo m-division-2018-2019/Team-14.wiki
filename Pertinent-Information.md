@@ -1,9 +1,18 @@
+![](https://lh3.googleusercontent.com/myQuZTp8VSHJ1eGB9pWNjtKsf3FdUNClluuicAaDDLcm6JbZ0mkfaAoxOwOMQaA07MCN)
+
+## TEAM MEMBERS:
+|NAME|ROLL NO.|USN|
+|----|--------|---|
+|KANTI SIDDESH|1356|01FE18BEE037|
+|SOUNDARYA|1316|01FE18BCS219|
+|KARTHIK DESAI|1357|01FE18BEE038|
+|S D SANKETH|1370|01FE18BEC141|
 # GESTURE BASED ROBOTICS
        Gesture Based Robotics (also known as Accelerometer Controlled Robotics)
        deals with robots which involve human-machine interaction - where a robot
        is controlled through hand movements sensed by an accelerometer.
 
-        The workshop helps participants understand the concepts and applications
+        The workshop helps us understand the concepts and applications
         of an accelerometer sensor,  microcontrollers and other electronic components
         used in Robotics.
         It includes practical training on building robots based on gesture recognition
