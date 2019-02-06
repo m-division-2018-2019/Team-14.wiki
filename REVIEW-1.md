@@ -11,4 +11,4 @@
 |6|
 
 ## PROBLEM DEFINATION:
-Design a unmanned gesture controlled panzer-tank which is easy to operate and use ,aimthe specific target with rotating armor . The tank should not disfunction and should not produce any current shock. 
+Design a unmanned gesture controlled panzer-tank which is easy to operate and use ,aim the specific target with rotating armor and move on land  . The tank should not disfunction and should not produce any current shock.
