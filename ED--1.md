@@ -57,6 +57,7 @@ Design a Unmanned Panzer Tank for Army Use which should be stable,safe,light-wei
 ## Constraints:
   1.  The cost of the tank should not exceed Rs.5000 since the market price starts with this range.
 1.    The dimensions should be about 25 * 15 * 10 cu.cm  because it is used as a spy bot to destroy the enemy base.
+1. It can be only operated on land.
 
  ## Revised Problem definition:
   Design an Unmanned Panzer Tank for Army use which should be stable,safe to handle,light-weighted and is able to hit the target.Cost of the the tank should not exceed Rs.5000/-and the dimensions  should be about 25 * 15 * 10 cu.cm. 
