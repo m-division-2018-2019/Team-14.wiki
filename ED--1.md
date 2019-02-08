@@ -1,8 +1,8 @@
-# NEED STATEMENT:GESTURE CONTROLLED BOT
+# NEED STATEMENT:Gesture controlled bot
 
-# UNMANNED PANZER TANK :
+# Gesture controlled pick and place robotic arm.
 
- We design a gesture controlled panzer tank which hits the target at any given angle from any given direction by sensing the movements of the hand.This is built for the army purpose which helps them to destroy the enemy base.
+ We will design a gesture controlled pick and place robotic arm which picks different objects and dispenses at a given point.
 
 
 ## TEAM MEMBERS:
@@ -23,53 +23,40 @@ Guide :**_Mr.Kaushik_**
 |3|What is the estimated budget?|Constraint|
 |4|How much space the bot will occupy?|Constraint|
 |5|What should be the approximate weight of the bot?|Objective|
-|6|On what type of surface it can be used?|Constraint|
-|7|How do you want to operate the bot?|Function|
-|8|Do you want your machine to be stable?|Objective|
+|6|On what type of land surface you want to run the bot ?|Constraint|
+|7|How do you want to interact with the bot?|Function|
+|8|Do you want your bot to be stable|Objective|
+|9|How much weight can the bot pick?|Constraint|
+|10|How accurate you want it to operate?|Objective|
+
 
 ## Design Objectives:
-1.   The panzar tank which we design must be stable, meaning: it shouldn't stuck and topple or stop working in between.
-1.   The model should be shock repellent which ensures safety of the user.
-1.   It should be light weighted.
-1.   Be able to hit the target from any direction and at any given angle.
+1.   The pick and place  which we design must be stable, meaning: it shouldn't stuck and topple or stop working in between.
+1.   It should be able to hit or move the obstacles ahead of it.
+1.   It should be agile.
+1.   It should be accurate and precise.
 
-
-## Pair-Wise Comparison Chart :
-|Goals|Stable|Safety|Light-weight|Hit The Target|Score|
-|-----|------|------|------------|-------------|-----|
-|Stable|****|1|0|2|3|
-|Safety|2|****|0|0|2|
-|Light-Weight|1|0|****|0|1|
-|Hit The Target|0|0|0|****|0|
-
-## Rank of objectives according to their priority :
-1) Stability
-2) Safety
-3) Light weight
-4) Hit the target
 
 
 
 ## Problem Definition:
 
-Design a Unmanned Panzer Tank for Army Use which should be stable,safe,light-weighted and is able to hit the target.
+Design a pick and place gesture controlled robotic arm which should pick and dispense an object at a given point.The bot is agile an can overcome the obstacles ahead of it and functions accurately and precisely.  
 
 ## Constraints:
   1.  The cost of the tank should not exceed Rs.5000 since the market price starts with this range.
-1.    The dimensions should be about 25 * 15 * 10 cu.cm  because it is used as a spy bot to destroy the enemy base.
-1. It can be only operated on land.
+1.    The dimensions should be about 25 * 15 * 10 cu.cm because it can be used very easily.
+1. It can only be operated on even surface of land.
+1. Can pick the objects whose weight is much less than its half of it.
 
  ## Revised Problem definition:
-  Design an Unmanned Panzer Tank for Army use which should be stable,safe to handle,light-weighted and is able to hit the target.Cost of the the tank should not exceed Rs.5000/-and the dimensions  should be about 25 * 15 * 10 cu.cm and should be operated on land.
+  Design a pick and place gesture controlled robotic arm which should pick and dispense an object at a given point.The bot is agile an can overcome the obstacles ahead of it and functions accurately and precisely. The can only be operated on even surface and Budget should be around Rs.5000.
+
    
 ## Functions :
-  1.  The tanker should hit the target at given angle from any direction.
-1.    It should be able able to launch 3 projectiles consecutively.
-1.    Sense the gesture of person and obstacles ahead of it. 
-1.    The sensor used in the mobile used to connect the movements of the hand and the movement of the panzer tanker should display at what angle our hand is being tilted or rotated. 
-1.    The armor can be rotated at any angle. 
+  1. Can pick and place the objects to the specific point.
+1. Can hit the obstacles ahead of it.
+1. Has the Rotatable robotic arm to fetch objects from any corner which operates on hand gestures.
 
 ## Revised problem definition :
-   Design an unmanned panzer tank which is stable,safe to handle,light weighted and is able to hit the target at any given angle from any direction specified as user.the armor of the tanker can be rotated at any angle.It should be able to launch 3 projectiles consecutively by sensing the gesture of a person using a mobile which even shows at what angle your hand is being tilted or rotated.the cost of this should not exceed Rs.5000/- and the dimensions should be about 25 * 15 * 10 cu.cm and should be operated on land.
-
-   
+  Design a pick and place gesture controlled robotic arm which should pick and dispense an object at a given point.The bot is agile an can overcome the obstacles ahead of it and functions accurately and precisely. The can only be operated on even surface and Budget should be around Rs.5000.It can hit the objects ahead of it and has rotatable robotic arm to fetch objects from any corner with the help of hand gestures.
