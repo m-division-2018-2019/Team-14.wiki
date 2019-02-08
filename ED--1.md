@@ -76,6 +76,7 @@ Design a pick and place gesture controlled robotic arm which should pick and dis
 2) Can hit the obstacles ahead of it.
 3) Has the Rotatable robotic arm to fetch objects from any corner which operates on hand gestures.
 4) This machine can also be used for fun purpose for kids who love playing with a buldozer.
+5) This bot can also be used for Home Assistance.
 
 ## Revised problem definition :
   Design a pick and place gesture controlled robotic arm which should pick and dispense an object at a given point.The bot is agile an can overcome the obstacles ahead of it and functions accurately and precisely. The can only be operated on even surface and Budget should be around Rs.5000.It can hit the objects ahead of it and has rotatable robotic arm to fetch objects from any corner with the help of hand gestures.
