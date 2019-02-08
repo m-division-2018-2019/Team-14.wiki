@@ -44,6 +44,7 @@
 |11)NICKEL-CADMIUM Battery|![](https://upload.wikimedia.org/wikipedia/commons/thumb/4/41/NiCd_various.jpg/330px-NiCd_various.jpg)|The nickel–cadmium battery is a type of rechargeable battery using nickel oxide hydroxide and metallic cadmium as electrodes.It has Charge/discharge efficiency of 70–90%.|
 |12)DC Motor|![](https://image.shutterstock.com/image-photo/small-dc-motor-gear-on-450w-172906946.jpg)|It is rotary electrical machine that converts direct current to mechanical energy to drive output.|
 |13)Roller|![](https://image.shutterstock.com/image-photo/roller-conveyor-450w-150566303.jpg)|Rollers are the mechanical tools used for motion of a body(rotational motion) since they have very less of friction| 
+||___________________________________|
 
 ## Medical purpose-gesture recognition system for physically challenged person
 |components used|images|fuctions|
