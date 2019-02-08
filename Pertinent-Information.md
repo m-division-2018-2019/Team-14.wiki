@@ -54,7 +54,7 @@
 |HT-12E ENCODER IC |![](https://www.engineersgarage.com/sites/default/files/HT12E_0.jpg)|HT12E is a 212 series encoder Integrated Circuit for remote control applications. It is commonly used for radio frequency (RF) applications. By using the paired HT12E encoder and HT12D decoder we can easily transmit and receive 12 bits of parallel data serially.|
 |MPU6050 ACCCELEROMETER/GRYOSCOPE SENSOR |![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR93fYqLgXnJYRU8SEeKKuz_Stkaj9xjixB2T9FWxZFq356aMtU)|It is a device used to measures the angular rotational velocity and it is also used to compute motion processing algorithms.|
 |750K OHMS RESISTOR|![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQHl_14pRg0l_5omCl6C-g2izz16M_cTAj8imPaAAT-ImjD82tG)|The main function of resistors in a circuit is to control the flow of current to other components.  If too much current flows through any device it may get  destroyed. So a resistor is used to limit the current.|
-|LED|![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTke307fP4g3ec65uIPFHKK9UPmnqWpXZ8CRt_u_hOW9PZAdkUR)|A light-emitting diode (LED) is a semiconductor light source that emits light when current flows through it.It is used in the circuit to check whether the current is circuit is in on or off condition.|
+|LED|![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTke307fP4g3ec65uIPFHKK9UPmnqWpXZ8CRt_u_hOW9PZAdkUR)|A light-emitting diode (LED) is a semiconductor light source that emits light when current flows through it.It is used in the circuit to check whether the current in the circuit is in on or off condition.|
 
 ## Robotic Arm.
 |Components used|image|functions|
