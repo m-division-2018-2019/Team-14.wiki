@@ -27,6 +27,11 @@ Guide :**_Mr.Kaushik_**
 |7|How do you want to operate the bot|Function|
 |8|Do you want your machine to be stable|Objective|
 
+## Design Objectives:
+1.   The panzar tank which we design must be stable, meaning: it shouldn't stuck and topple or stop working in between.
+1.   The model should be shock repellent which ensures safety of the user.
+1.   It should be light weighted.
+1.   Be able to hit the target from any direction and at any given angle.
 
 
 ## Pair-Wise Comparison Chart :
@@ -43,11 +48,6 @@ Guide :**_Mr.Kaushik_**
 3) Light weight
 4) Hit the target
 
-## Design Objectives:
-1.   The panzar tank which we design must be stable, meaning: it shouldn't stuck and topple or stop working in between.
-1.   The model should be shock repellent which ensures safety of the user.
-1.   It should be light weighted.
-1.   Be able to hit the target from any direction and at any given angle.
 
 
 ## Problem Definition:
