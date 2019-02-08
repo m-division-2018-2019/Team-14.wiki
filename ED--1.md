@@ -29,6 +29,24 @@ Guide :**_Mr.Kaushik_**
 |9|How much weight can the bot pick?|Constraint|
 |10|How accurate you want it to operate?|Objective|
 
+Pair wise Comparison chart
+
+
+|goals|dispense the object|agile|hit the target|reduce manpower|stability|fun purpose|score|
+|-----|-------------------|-----|--------------|---------------|---------|-----------|-----|
+|dispense the object|*****|0|0|2|1|2|5|
+|agile|1|*****|1|0|0|0|1|
+|hit the target|0|1|*****|0|0|1|2|
+|reduce manpower|1|0|0|*****|0|1|0|2|
+|stability|1|0|1|0|*****|0|2|
+
+## Rank of objectives based on priority.
+
+1) Dispense the objects picked by it.
+2) The model should be agile. 
+3) able to hit the obstacle ahead of it.
+4) It is designed to reduce the manpower in daily lives.
+5) The machine should be stable and should not topple or stop working in between. 
 
 ## Design Objectives:
 1.   The pick and place  which we design must be stable, meaning: it shouldn't stuck and topple or stop working in between.
@@ -54,9 +72,10 @@ Design a pick and place gesture controlled robotic arm which should pick and dis
 
    
 ## Functions :
-  1. Can pick and place the objects to the specific point.
-1. Can hit the obstacles ahead of it.
-1. Has the Rotatable robotic arm to fetch objects from any corner which operates on hand gestures.
+1) Can pick and place the objects to the specific point.
+2) Can hit the obstacles ahead of it.
+3) Has the Rotatable robotic arm to fetch objects from any corner which operates on hand gestures.
+4) This machine can also be used for fun purpose for kids who love playing with a buldozer.
 
 ## Revised problem definition :
   Design a pick and place gesture controlled robotic arm which should pick and dispense an object at a given point.The bot is agile an can overcome the obstacles ahead of it and functions accurately and precisely. The can only be operated on even surface and Budget should be around Rs.5000.It can hit the objects ahead of it and has rotatable robotic arm to fetch objects from any corner with the help of hand gestures.
