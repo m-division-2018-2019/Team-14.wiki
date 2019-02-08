@@ -2,7 +2,7 @@
 
 # UNMANNED PANZER TANK :
 
- We design a gesture controlled panzer tank which hits the target at any given angle from any given direction by sensing the movements of the hand.This is built for the army purpose which helps them yo destroy the enemy base.
+ We design a gesture controlled panzer tank which hits the target at any given angle from any given direction by sensing the movements of the hand.This is built for the army purpose which helps them to destroy the enemy base.
 
 
 ## TEAM MEMBERS:
