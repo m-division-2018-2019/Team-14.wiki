@@ -1,7 +1,6 @@
 ## Task 2.1:Problem definition
 
-Design a pick and place gesture controlled robotic arm which should pick and dispense objects of different shape at a given point.The bot is agile(fast and quick responsive) and should be stable(not topple) and have a good battery life.
-It can only be operated on even surface and Budget should be around Rs.5000.It should be ready within 3 months.The bot should pick the objects firmly.It can lift the object with the dimensions of the small match box.It can move in different directions as indicated by gestures.It is used in gaming especially for kids where two bots with same features can compete with each other and see which bot can pick more items in given slot of time.
+Design a pick and place gesture controlled robotic arm which should pick and dispense objects.The bot should be agile(fast and quick responsive),stable(not topple) and should be able to work continuously for 3 hours. The robot should be operable on flat surfaces and cost should not exceed Rs.5000.Construction and testing should be completed with in 3 months.The bot should hold the objects firmly and can lift the object with the dimensions of the range (3 * 3 * 3)cu.cm to (5 * 5 * 5)cu.cm.It can move in different directions as indicated by gestures. It should be able to pick and place 1 object/min.
 
 ## Task 2.2:List the inputs,outputs of the system and represent black box model.
 
