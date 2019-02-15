@@ -2,7 +2,7 @@
 
 # Gesture controlled pick and place robotic arm.
 
- We will design a gesture controlled pick and place robotic arm which picks different objects and dispenses at a given point.
+ We will design a gesture controlled pick and place robotic arm which picks objects and dispenses at a given point.
 
 ## TEAM MEMBERS:
 |NAME|ROLL NO.|USN|
@@ -70,9 +70,8 @@ Design a pick and place gesture controlled robotic arm which should pick and dis
 1) Can pick and place the objects to the specific point.
 2) Can move in different directions as indicated by gestures. 
 3) Has the Rotatable robotic arm to fetch objects from any corner which operates on hand gestures.
-4) It is used in gaming especially for kids where two bots with features can compete with each other and see which bot can 
-   pick more items in given slot of time.
+4) It is used in gaming especially for kids where two bots with same features can compete with each other and see which bot can pick more items in given slot of time.
 
 ## Revised problem definition :
  Design a pick and place gesture controlled robotic arm which should pick and dispense objects at a given point.The bot is agile(fast and quick responsive) and should be stable(not topple) and have a good battery life.
-It can only be operated on even surface and Budget should be around Rs.5000.It should be ready within 3 months.The bot should pick the objects firmly.It can lift the object with the dimensions of the small match box.It can move in different directions as indicated by gestures.It is used in gaming especially for kids where two bots with features can compete with each other and see which bot can pick more items in given slot of time.
+It can only be operated on even surface and Budget should be around Rs.5000.It should be ready within 3 months.The bot should pick the objects firmly.It can lift the object with the dimensions of the small match box.It can move in different directions as indicated by gestures.It is used in gaming especially for kids where two bots with same features can compete with each other and see which bot can pick more items in given slot of time.
