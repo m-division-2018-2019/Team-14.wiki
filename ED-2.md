@@ -13,10 +13,9 @@ Design a pick and place gesture controlled robotic arm which should pick and dis
 
 ## Task 2.3 List the functions of system.
 ## Functions :
-1) The Bot is controlled with help of Gestures.
-2) The Bot pick and place the objects of different shapes.
-3) The Bot should move in different directions.
-4) The Bot communicate with the user by responding to his actions.
+1) The Bot pick and place the 1 object/min.
+2) The Bot should move in different directions.
+3) The Bot communicate with the user by responding to his actions.
 
 ## Task 2.4: Complete the morphological chart by exploring the other alternative means of achieving the functions.
 
