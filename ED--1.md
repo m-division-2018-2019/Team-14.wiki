@@ -50,33 +50,29 @@ Pair wise Comparison chart
 1.   The pick and place bot which we design must be stable, meaning: it shouldn't stuck and topple or stop working in between.
 1.  The bot should have a good battery life.
 1.   It should be agile(fast and quick responsive in identifying gestures).
-1.  Should pick and place objects with different shape.
 
 ## Problem Definition:
 
-Design a pick and place gesture controlled robotic arm which should pick and dispense objects of different shape at a given point.The bot should be agile and should be stable(not topple) and have a good battery life.
+Design a pick and place gesture controlled robotic arm which should pick and dispense objects at a given point.The bot should be agile and should be stable(not topple) and have a good battery life.
 
 ## Constraints:
 1.  The cost of the bot should not exceed Rs.5000 since the market price starts with this range.
 1.  It should be ready within 3 months.
 1.  It can only be operated on even surface of land.
 1.  The bot should pick the objects firmly.
+1.  Can lift the object with the dimensions of the small match box.
 
  ## Revised Problem definition:
-  Design a pick and place gesture controlled robotic arm which should pick and dispense objects of different shape at a given point.The bot is agile(fast and quick responsive) and should be stable(not topple) and have a good battery life.
-. It can only be operated on even surface and Budget should be around Rs.5000.It should be ready within 3 months.The bot should pick the objects firmly.
-
-   
+  Design a pick and place gesture controlled robotic arm which should pick and dispense objects at given point.The bot is agile(fast and quick responsive) and should be stable(not topple) and have a good battery life.
+. It can only be operated on even surface and Budget should be around Rs.5000.It should be ready within 3 months.The bot should pick the objects firmly. Can lift the object with the dimensions of the small match box.
+ 
 ## Functions :
 1) Can pick and place the objects to the specific point.
-2) The Bot can be used in House to arrange the utensils in the rack.
+2) Can move in different directions as indicated by gestures. 
 3) Has the Rotatable robotic arm to fetch objects from any corner which operates on hand gestures.
 4) It is used in gaming especially for kids where two bots with features can compete with each other and see which bot can 
    pick more items in given slot of time.
-5) It can be used in pet shops to pick the pet food and providing food to them.
-6) It can be used in factories to pick the defective products from a conveyor belt sensed by the computer and place it in 
-   other belt.
 
 ## Revised problem definition :
- Design a pick and place gesture controlled robotic arm which should pick and dispense objects of different shape at a given point.The bot is agile(fast and quick responsive) and should be stable(not topple) and have a good battery life.
-It can only be operated on even surface and Budget should be around Rs.5000.It should be ready within 3 months.The bot should pick the objects firmly.It is used in gaming especially for kids where two bots with features can compete with each other and see which bot can pick more items in given slot of time and  can be used in House to arrange the utensils in the rack and also it can be used in pet shops to pick the pet food and providing food to them.
+ Design a pick and place gesture controlled robotic arm which should pick and dispense objects at a given point.The bot is agile(fast and quick responsive) and should be stable(not topple) and have a good battery life.
+It can only be operated on even surface and Budget should be around Rs.5000.It should be ready within 3 months.The bot should pick the objects firmly.It can lift the object with the dimensions of the small match box.It can move in different directions as indicated by gestures.It is used in gaming especially for kids where two bots with features can compete with each other and see which bot can pick more items in given slot of time.
