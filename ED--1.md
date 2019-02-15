@@ -30,7 +30,6 @@ Guide :**_Mr.Kaushik_**
 
 Pair wise Comparison chart
 
-
 |goals|dispense the object|agile|Good Battery life|stability|score|
 |-----|-------------------|-----|--------------|---------------|---------|
 |dispense the object|****|1|1|1|3|
@@ -42,13 +41,13 @@ Pair wise Comparison chart
 
 1) Dispense the objects picked by it at specific point indicated by gestures.
 2) The model should be agile(fast and quick responsive). 
-3)  The bot should have a good battery life.
+3) Should be able to work continuously for 3 hours
 4) The machine should be stable and should not topple or stop working in between. 
 
 ## Design Objectives:
 1.   Dispense the objects picked by it at specific point indicated by gestures.
 1.   The pick and place bot which we design must be stable, meaning: it shouldn't stuck and topple or stop working in between.
-1.  The bot should have a good battery life.
+1.  Should be able to work continuously for 3 hours.
 1.   It should be agile(fast and quick responsive in identifying gestures).
 
 ## Problem Definition:
@@ -59,18 +58,19 @@ Design a pick and place gesture controlled robotic arm which should pick and dis
 1.  The cost of the bot should not exceed Rs.5000 since the market price starts with this range.
 1.  It should be ready within 3 months.
 1.  It can only be operated on even surface of land.
-1.  The bot should pick the objects firmly.
-1.  Can lift the object with the dimensions of the small match box.
+1.  The bot should hold the objects firmly.
+1.  Can lift the object with the dimensions of the range  (3 * 3 * 3)cu.cm to (5 * 5 * 5)cu.cm.
 
  ## Revised Problem definition:
   Design a pick and place gesture controlled robotic arm which should pick and dispense objects at given point.The bot is agile(fast and quick responsive) and should be stable(not topple) and have a good battery life.
-. It can only be operated on even surface and Budget should be around Rs.5000.It should be ready within 3 months.The bot should pick the objects firmly. Can lift the object with the dimensions of the small match box.
+. It can only be operated on even surface and Budget should be around Rs.5000.It should be ready within 3 months.The bot should pick the objects firmly.Can lift the object with the dimensions of the range  (3 * 3 * 3)cu.cm to (5 * 5 * 5)cu.cm.
+
  
 ## Functions :
 1) Can pick and place the objects to the specific point.
 2) Can move in different directions as indicated by gestures. 
 3) Has the Rotatable robotic arm to fetch objects from any corner which operates on hand gestures.
-4) It is used in gaming especially for kids where two bots with same features can compete with each other and see which bot can pick more items in given slot of time.
+4) It should be able to pick and place 1 object/min.
 
 ## Revised problem definition :
- Design a pick and place gesture controlled robotic arm which should pick and dispense objects.The bot should be agile(fast and quick responsive),stable(not topple) and should be able to work continuously for 3 hours. The robot should be operable on flat surfaces and cost should not exceed Rs.5000.Construction and testing should be completed with in 3 months.The bot should hold the objects firmly and can lift the object with the dimensions of the range (3 * 3 * 3)cu.cm to (5 * 5 * 5)cu.cm.It can move in different directions as indicated by gestures.It should be able to pick and place 1 object/min.
+ Design a pick and place gesture controlled robotic arm which should pick and dispense objects.The bot should be agile(fast and quick responsive),stable(not topple) and should be able to work continuously for 3 hours. The robot should be operable on flat surfaces and cost should not exceed Rs.5000.Construction and testing should be completed with in 3 months.The bot should hold the objects firmly and can lift the object with the dimensions of the range (3 * 3 * 3)cu.cm to (5 * 5 * 5)cu.cm.It can move in different directions as indicated by gestures. It should be able to pick and place 1 object/min.
