@@ -18,22 +18,6 @@ Design a pick and place gesture controlled robotic arm which should pick and dis
 3) The Bot should be in sync with the user by responding to his actions.
 
 ## Glass Box Representation
-1).The Bot pick and place the 1 object/min.
-  1.  accepting the gestures of the hand 
-1.    pick the object from a place 
-1.    the locomotives of the robot should be quick by stepper motor and gear drive
-1.    place the object in other place
-
-2) The Bot should move in different directions.
-  1.  moving our hand to right the bot should move right.
-1.    moving our hand to left the bot should move left.
-1.    moving our hand to forward the bot should move forward.
-1.    moving our hand to backward the bot should move backward.
-1.    by rolling our hand the bot should should rotate. 
-  
-3) The Bot should be in sync with the user by responding to his actions.
- 1.  the sensor used in the robot used quickly accepts the data(gestures)
-1.   react to the movements in the order of milliseconds.
 
 
 ## Task 2.4: Complete the morphological chart by exploring the other alternative means of achieving the functions.
