@@ -21,6 +21,8 @@ Design a pick and place gesture controlled robotic arm which should pick and dis
 
 ![](https://github.com/m-division-2018-2019/Team-14/blob/master/ED2.PNG)
 
+![](https://github.com/m-division-2018-2019/Team-14/blob/master/ED2.0.PNG)
+
 ## Task 2.4: Complete the morphological chart by exploring the other alternative means of achieving the functions.
 
 |Sl.no|Function|Mean 1|Mean 2|Mean 3|Mean 4|
