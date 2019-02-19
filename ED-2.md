@@ -19,7 +19,7 @@ Design a pick and place gesture controlled robotic arm which should pick and dis
 
 ## Glass Box Representation
 
-![](https://github.com/m-division-2018-2019/Team-14/blob/master/Capture1.PNG)
+![](https://github.com/m-division-2018-2019/Team-14/blob/master/Capture8.PNG)
 
 ![](https://github.com/m-division-2018-2019/Team-14/blob/master/Capture2.PNG)
 
