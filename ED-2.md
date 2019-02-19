@@ -34,5 +34,9 @@ Design a pick and place gesture controlled robotic arm which should pick and dis
 
 ## Designs
 
-![](https://github.com/m-division-2018-2019/Team-14/blob/master/IMG_20190219_130554.jpg)
-
+|Sl.no|Design|movement|pick and place|
+|-----|------|------|----------------|
+|1)||||
+|2)||||
+|3)||||
+|4)||||
