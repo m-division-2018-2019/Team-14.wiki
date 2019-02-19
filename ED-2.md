@@ -19,7 +19,9 @@ Design a pick and place gesture controlled robotic arm which should pick and dis
 
 ## Glass Box Representation
 
+![](https://github.com/m-division-2018-2019/Team-14/blob/master/Capture1.PNG)
 
+![](https://github.com/m-division-2018-2019/Team-14/blob/master/Capture2.PNG)
 
 ## Task 2.4: Complete the morphological chart by exploring the other alternative means of achieving the functions.
 
