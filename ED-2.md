@@ -27,10 +27,10 @@ Design a pick and place gesture controlled robotic arm which should pick and dis
 
 |Sl.no|Function|Mean 1|Mean 2|Mean 3|Mean 4|
 |-----|--------|------|------|------|------|
-|1)|Gesture|Hand|Mobile|Fingers|Voice|
-|2)|Pick and Place|Electromagnet|Robotic Arms|Hooks||
-|3)|Communication|IR Sensor|Bluetooth|Voice Recognition|Transmitter|
-|4)|Movement|Actuators|Gestures|Conveyor Belt|Rollers|
+|1)|Gesture|Hand|Palm|Fingers|Voice|
+|2)|Pick and Place|Rotatable arm|Robotic Arms|Hooks|Pick and store mechanism|
+|3)|Communication|WiFi|Bluetooth|Zigbee radio modem||
+|4)|Movement|Belt drive mechanism|Wheels|Belt mechanism|Rollers|
 
 ## Designs
 
