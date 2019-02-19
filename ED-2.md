@@ -31,3 +31,8 @@ Design a pick and place gesture controlled robotic arm which should pick and dis
 |2)|Pick and Place|Electromagnet|Robotic Arms|Hooks||
 |3)|Communication|IR Sensor|Bluetooth|Voice Recognition|Transmitter|
 |4)|Movement|Actuators|Gestures|Conveyor Belt|Rollers|
+
+## Designs
+
+![](https://github.com/m-division-2018-2019/Team-14/blob/master/IMG_20190219_130554.jpg)
+
