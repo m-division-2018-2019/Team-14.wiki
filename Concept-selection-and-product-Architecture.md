@@ -1,7 +1,7 @@
 # Objectives based on their priority
 
-1. Dispense the object 
-1. Agile 
+1. Dispense the object -10
+1. Agile -9
 1. Good battery life -8
 1. Stability -7
 
@@ -27,3 +27,34 @@
 ||Total score||51|-30|-14|0|
 
 ###  Design 1 is selected as a best idea
+# Justification chart
+## Design 1
+|Objective|Score|Justification|
+|---------|-----|-------------|
+|Dispense the object|20||
+|Agile|9||
+|Good battery life|8||
+|Stability|14||
+
+
+## Design 2
+|Objective|Score|Justification|
+|---------|-----|-------------|
+|Dispense the object|10||
+|Agile|-18||
+|Good battery life|-8||
+|Stability|-14||
+
+
+## Design 3
+
+|Objective|Score|Justification|
+|---------|-----|-------------|
+|Dispense the object|10||
+|Agile|-9||
+|Good battery life|-8||
+|Stability|-7||
+
+
+## Design 4 
+Design 4 is considered as Datum. 
