@@ -1,6 +1,29 @@
-# Weightage assigned to the objectives
-On the scale of 5
-1. Dispense the object - 4
-1. Agile -3
-1. Good battery life -1
-1. Stability -2
+# Objectives based on their priority
+
+1. Dispense the object 
+1. Agile 
+1. Good battery life -8
+1. Stability -7
+
+# Weightage of Objectives(on scale of 10)
+
+|Sl.no|Objective|Weightage|
+|-----|---------|---------|
+|1)|Dispense the object|10|
+|2)|Agile|9|
+|3)|Good battery life|8|
+|4)|Stability|7|
+
+# PUGH CHART
+
+|Sl.no|Objective|Weightage|Design 1|Design 2|Design 3|Design 4|
+|-----|---------|---------|--------|--------|--------|--------|
+|1)|Dispense the object|10|++|+|+|DATUM|
+|2)|Agile|9|+|--|-|DATUM|
+|3)|Good battery life|8|+|-|-|DATUM|
+|4)|Stability|7|++|--|-|DATUM|
+||Negative score||0|-40|-24|0|
+||Positive score||51|10|10|0|
+||Total score||51|-30|-14|0|
+
+###  Design 1 is selected as a best idea
