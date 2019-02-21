@@ -31,10 +31,11 @@ Data:Gesture in the form of signal data is transferred to all the systems to per
 |energy|0|0|0|
 |data|1|0|0|
 |material|0|0|0|
-|spatial|0|0|0|
+|spatial|0|1|1|
 
 Explanation: 
 Data: The movement of the bot take place as per the signals sent by the user.
+Spatial: The data received must sync with the movement of the bot.
 
 ## Subsystem 3
 |Interaction|subsystem 1|subsystem 2|subsystem 4|
