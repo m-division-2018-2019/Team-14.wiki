@@ -2,8 +2,9 @@
 
 ![](https://github.com/m-division-2018-2019/Team-14/blob/master/muttu.PNG)
 
+# Subsystems
 
-
+![](https://github.com/m-division-2018-2019/Team-14/blob/master/Capture-.PNG)
 
 # Subsystem
 1. Control unit
@@ -17,38 +18,42 @@
 |Interaction|subsystem 2|subsystem 3|subsystem 4|
 |-----------|-----------|-----------|-----------|
 |energy|0|0|0|
-|data|1|0|0|
+|data|1|1|1|
 |material|0|0|0|
 |spatial|0|0|0|
 
-Explanation: gesture in the form of signal data is transferred. 
+Explanation:
+Data:Gesture in the form of signal data is transferred to all the systems to perform the actions. 
 
 ## Subsystem 2
 |Interaction|subsystem 1|subsystem 3|subsystem 4|
 |-----------|-----------|-----------|-----------|
-|energy|0|1|1|
-|data|0|1|1|
+|energy|0|0|0|
+|data|1|0|0|
 |material|0|0|0|
-|spatial|0|1|1|
+|spatial|0|0|0|
 
-Explanation: Electricity is transferred from subsystem 2 to subsystem 3 and subsystem 4. The received gesture data is converted into movements and sent to next subsystem. 
+Explanation: 
+Data: The movement of the bot take place as per the signals sent by the user.
 
 ## Subsystem 3
 |Interaction|subsystem 1|subsystem 2|subsystem 4|
 |-----------|-----------|-----------|-----------|
 |energy|0|0|0|
-|data|0|1|0|
+|data|1||0|
 |material|0|0|0|
 |spatial|0|0|0|
 
-Explanation: The data received must be in sync with movement made by the robot. 
+Explanation: 
+Data:The picking process takes place by when the signal is received from the user. 
 
-## Subsystem 3
+## Subsystem 4
 |Interaction|subsystem 1|subsystem 2|subsystem 4|
 |-----------|-----------|-----------|-----------|
 |energy|0|0|0|
-|data|0|0|1|
+|data|1|0|0|
 |material|0|0|0|
 |spatial|0|0|0|
 
-Explanation: The data received must be in sync with movement made by the robot. 
+Explanation: 
+Data:The picking process takes place by when the signal is received from the user. 
