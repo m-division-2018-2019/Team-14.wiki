@@ -4,7 +4,7 @@
 
 # Subsystems
 
-![](https://github.com/m-division-2018-2019/Team-14/blob/master/Capture-.PNG)
+![](https://github.com/m-division-2018-2019/Team-14/blob/master/Capture123.PNG)
 
 # Subsystem
 1. Control unit
