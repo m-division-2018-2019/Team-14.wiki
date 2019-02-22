@@ -2,7 +2,7 @@
 
 # Gesture controlled pick and place robotic arm.
 
-Design a pick and place gesture controlled robotic arm which should pick and dispense objects.The bot should be agile(fast and quick responsive),stable(not topple) and should be able to work continuously for 3 hours. The robot should be operable on flat surfaces and cost should not exceed Rs.5000.Construction and testing should be completed with in 3 months.The bot should hold the objects firmly and can lift the object with the dimensions of the range (3 * 3 * 3)cu.cm to (5 * 5 * 5)cu.cm.It can move in different directions as indicated by gestures. It should be able to pick and place 1 object/min.
+Design a pick and place gesture controlled robotic arm which should pick and dispense objects.The bot should be agile(fast and quick responsive),stable(not topple) and should be able to work continuously for 3 hours. The robot should be operable on flat surfaces and cost should not exceed Rs.5000.Construction and testing should be completed with in 3 months.The bot should hold the objects firmly and can lift the object with the dimensions of the range (3 * 3 * 3)cm3 to (5 * 5 * 5)cm3.It can move in different directions as indicated by gestures. It should be able to pick and place 1 object/min.
 
 ## TEAM MEMBERS:
 |NAME|ROLL NO.|USN|
@@ -59,11 +59,11 @@ Design a pick and place gesture controlled robotic arm which should pick and dis
 1.  It should be ready within 3 months.
 1.  It can only be operated on even surface of land.
 1.  The bot should hold the objects firmly.
-1.  Can lift the object with the dimensions of the range  (3 * 3 * 3)cu.cm to (5 * 5 * 5)cu.cm.
+1.  Can lift the object with the dimensions of the range  (3 * 3 * 3)cm3 to (5 * 5 * 5)cm3.
 
  ## Revised Problem definition:
   Design a pick and place gesture controlled robotic arm which should pick and dispense objects at given point.The bot is agile(fast and quick responsive) and should be stable(not topple) and have a good battery life.
-. It can only be operated on even surface and Budget should be around Rs.5000.It should be ready within 3 months.The bot should pick the objects firmly.Can lift the object with the dimensions of the range  (3 * 3 * 3)cu.cm to (5 * 5 * 5)cu.cm.
+. It can only be operated on even surface and Budget should be around Rs.5000.It should be ready within 3 months.The bot should pick the objects firmly.Can lift the object with the dimensions of the range  (3 * 3 * 3)cm3 to (5 * 5 * 5)cm3.
 
  
 ## Functions :
@@ -73,4 +73,4 @@ Design a pick and place gesture controlled robotic arm which should pick and dis
 4) It should be able to pick and place 1 object/min.
 
 ## Revised problem definition :
- Design a pick and place gesture controlled robotic arm which should pick and dispense objects.The bot should be agile(fast and quick responsive),stable(not topple) and should be able to work continuously for 3 hours. The robot should be operable on flat surfaces and cost should not exceed Rs.5000.Construction and testing should be completed with in 3 months.The bot should hold the objects firmly and can lift the object with the dimensions of the range (3 * 3 * 3)cu.cm to (5 * 5 * 5)cu.cm.It can move in different directions as indicated by gestures. It should be able to pick and place 1 object/min.
+ Design a pick and place gesture controlled robotic arm which should pick and dispense objects.The bot should be agile(fast and quick responsive),stable(not topple) and should be able to work continuously for 3 hours. The robot should be operable on flat surfaces and cost should not exceed Rs.5000.Construction and testing should be completed with in 3 months.The bot should hold the objects firmly and can lift the object with the dimensions of the range (3 * 3 * 3)cm3 to (5 * 5 * 5)cm3.It can move in different directions as indicated by gestures. It should be able to pick and place 1 object/min.
