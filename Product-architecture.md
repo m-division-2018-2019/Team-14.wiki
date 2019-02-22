@@ -6,6 +6,9 @@
 
 ![](https://github.com/m-division-2018-2019/Team-14/blob/master/Capture123.PNG)
 
+# Function tree
+![](https://github.com/m-division-2018-2019/Team-14/blob/master/hierarchy.PNG)
+
 # Subsystem
 1. Control unit
 1. Motional unit
