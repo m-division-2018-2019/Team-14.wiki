@@ -36,7 +36,7 @@ Design a pick and place gesture controlled robotic arm which should pick and dis
 
 |Sl.no|Design|movement|pick and place|
 |-----|------|------|----------------|
-|1)|![](https://github.com/m-division-2018-2019/Team-14/blob/master/IMG_20190219_130554.jpg)|Belt mechanism|Robotic arm|
-|2)|![](https://github.com/m-division-2018-2019/Team-14/blob/master/IMG_20190219_150742.jpg)|Belt Drive|Hook|
-|3)|![](https://github.com/m-division-2018-2019/Team-14/blob/master/IMG_20190219_150954.jpg)|Wheels|Rotatable arm|
-|4)|![](https://github.com/m-division-2018-2019/Team-14/blob/master/IMG_20190219_151937.jpg)|Rollers|Pick and store mechanism|
+|1)|![](https://github.com/m-division-2018-2019/Team-14/blob/master/IMG_20190222_102320.jpg)|Belt mechanism|Robotic arm|
+|2)|![](https://github.com/m-division-2018-2019/Team-14/blob/master/IMG_20190222_102352.jpg)|Belt Drive|Hook|
+|3)|![](https://github.com/m-division-2018-2019/Team-14/blob/master/IMG_20190222_102424.jpg)|Wheels|Rotatable arm|
+|4)|![](https://github.com/m-division-2018-2019/Team-14/blob/master/IMG_20190222_102006.jpg)|Rollers|Pick and store mechanism|
