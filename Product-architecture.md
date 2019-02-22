@@ -6,7 +6,7 @@
 
 ![](https://github.com/m-division-2018-2019/Team-14/blob/master/Capture123.PNG)
 
-# Function tree
+# Component Hierarchy
 ![](https://github.com/m-division-2018-2019/Team-14/blob/master/hierarchy.PNG)
 
 # Subsystem
@@ -17,8 +17,8 @@
 
 
 # Interaction table
-## Subsystem 1
-|Interaction|subsystem 2|subsystem 3|subsystem 4|
+## control unit
+|Interaction|motional unit|picking unit|placing unit|
 |-----------|-----------|-----------|-----------|
 |energy|0|0|0|
 |data|1|1|1|
@@ -28,8 +28,8 @@
 Explanation:
 Data:Gesture in the form of signal data is transferred to all the systems to perform the actions. 
 
-## Subsystem 2
-|Interaction|subsystem 1|subsystem 3|subsystem 4|
+## motional unit
+|Interaction|control unit|picking unit|placing unit|
 |-----------|-----------|-----------|-----------|
 |energy|0|0|0|
 |data|1|0|0|
@@ -40,8 +40,8 @@ Explanation:
 Data: The movement of the bot take place as per the signals sent by the user.
 Spatial: The data received must sync with the movement of the bot.
 
-## Subsystem 3
-|Interaction|subsystem 1|subsystem 2|subsystem 4|
+## picking unit
+|Interaction|control unit|motional unit|placing unit|
 |-----------|-----------|-----------|-----------|
 |energy|0|0|0|
 |data|1||0|
@@ -51,8 +51,8 @@ Spatial: The data received must sync with the movement of the bot.
 Explanation: 
 Data:The picking process takes place by when the signal is received from the user. 
 
-## Subsystem 4
-|Interaction|subsystem 1|subsystem 2|subsystem 4|
+## placing unit
+|Interaction|control unit|motional unit|picking unit|
 |-----------|-----------|-----------|-----------|
 |energy|0|0|0|
 |data|1|0|0|
@@ -60,4 +60,4 @@ Data:The picking process takes place by when the signal is received from the use
 |spatial|0|0|0|
 
 Explanation: 
-Data:The picking process takes place by when the signal is received from the user. 
+Data:The placing process takes place by when the signal is received from the user. 
