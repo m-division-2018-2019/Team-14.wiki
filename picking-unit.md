@@ -1,2 +1,14 @@
 ## PICKING UNIT
 ### CIRCUIT UNIT
+![](https://github.com/m-division-2018-2019/Team-14/blob/master/PICK%20AND%20PLACE%20UNIT.png)
+
+## Bll of material
+
+|Sl.no|Part|components|Description|Quantity|Fabrication|
+|-----|----|----------|-----------|--------|-----------|
+|1|Gripper|plastic|It has two supporting links to lift the object|1|-|
+|2|Servo motor|Gears and wires|It can used to rotate the robotic arm|4|-|
+|3|Microcontroller|arduino mega 2560|It contains everything that supports the microcontroller.It has 54 pins in it|1|-|
+|4|tranceiver|NRF24L01|It is a wireless tranceiver which works at 2.4GHz|1|-|
+|5|capacitor|100nF||1|-|
+|6|capacitor|electrolytic capacitor||1|-|
