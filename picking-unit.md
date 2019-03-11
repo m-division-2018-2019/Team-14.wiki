@@ -1,8 +1,11 @@
 ## PICKING UNIT
 ### CIRCUIT UNIT
+
 ![](https://github.com/m-division-2018-2019/Team-14/blob/master/PICK%20AND%20PLACE%20UNIT.png)
 
-## Bll of material
+
+
+## Bill of material
 
 |Sl.no|Part|components|Description|Quantity|Fabrication|
 |-----|----|----------|-----------|--------|-----------|
@@ -12,3 +15,4 @@
 |4|tranceiver|NRF24L01|It is a wireless tranceiver which works at 2.4GHz|1|-|
 |5|capacitor|100nF||1|-|
 |6|capacitor|electrolytic capacitor||1|-|
+|7|fastner|nut and belt|thids fastens the links between the gripper.
