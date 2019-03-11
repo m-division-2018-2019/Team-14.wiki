@@ -13,3 +13,6 @@
 |5|capacitor|100nF||1|-|
 |6|capacitor|electrolytic capacitor||1|-|
 |7|fastner|nut and belt|this fastens the links between the gripper.|
+|8|Bread board|plastic and some metals|It provides the space for the connections|
+|9|power supply|Wall adapter power supply|It is 12V dc supply which works with 100-240ac|1|-|
+|10|voltage regulator|L7805|Voltage regulators get a range of voltages as its input and produces a single and steady voltage as output.|1|-|
