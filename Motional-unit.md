@@ -10,4 +10,7 @@
 |2|DC motor|Magnets and coils|A micro metal geared DC motor. It has a ratio of 298:1 and has a max speed of 90 RPM  voltage up to 12V.|4|-|
 |3|wheels |plastics and rubber|It brings the motion the bot|4|-|
 |4|Driver|Relay|It is used to isolate components and create a sub-circuit in your circuit, with a different voltage.|1|-|
-|5|
+|5|Power supply|wall adapter power supply|It works and the input volatge of 100-200acv and provides voltage of 12v|1|-|
+|6|N Channel MOSFET||It has an insulated gate which decides the conductivity of the device through its voltage|4|-|
+|7|Resistor|10 k ohm resistor|It is to divide the current flow ,adjust the signal levels|4|-|
+|8|Diode rectifier|PN  juncton with the two conne cting ends|A diode is a two-terminal electronic component that conducts primarily in one direction.|4|-|
