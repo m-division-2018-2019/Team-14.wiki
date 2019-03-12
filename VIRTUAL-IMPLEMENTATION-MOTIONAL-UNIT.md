@@ -14,5 +14,5 @@
 |6|N Channel MOSFET||It has an insulated gate which decides the conductivity of the device through its voltage|4|-|
 |7|Resistor|10 k ohm resistor|It is to divide the current flow ,adjust the signal levels|4|-|
 |8|Diode rectifier|PN juncton with the two connecting ends|A diode is a two-terminal electronic component that conducts primarly in one direction|4|-|
-|9|jummper wire pack |M-M|insulated wires and the two connecting ends||2|-|
+|9|jummper wire pack |M-M|insulated wires and the two connecting ends|2||-|
 |10|jummper wire pack|M/F|It has insulated wire with two conducting ends one is sharp edge and other is hollow|1|-|
