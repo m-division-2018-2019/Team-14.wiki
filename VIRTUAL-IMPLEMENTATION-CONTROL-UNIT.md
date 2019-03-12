@@ -13,3 +13,4 @@
 |5|Resistor|connecting ends|a 22kohm resistor is needed|1|-|
 |6|jumper wires M\M pack|insulated wires|It has two sharp ends on two sides which is used for piercing the pins|1|-|
 |7|Flex sensor||As the sensor is flexed its resistance increases|1|-|
+|8|Arduino|microcontroller|It contains everything to support the microcontroller and has 54 pins|1|-|
