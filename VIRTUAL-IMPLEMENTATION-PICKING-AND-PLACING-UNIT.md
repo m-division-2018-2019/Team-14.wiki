@@ -2,6 +2,13 @@
 ## CIRCUIT UNIT
 
 ![](https://github.com/m-division-2018-2019/Team-14/blob/master/PICK%20AND%20PLACE%20UNIT.png)
+
+## FLOW CHART OF PICKING AND PLACING UNIT
+
+![](https://github.com/m-division-2018-2019/Team-14/blob/master/system3%20(1).png)
+
+![](https://github.com/m-division-2018-2019/Team-14/blob/master/system4.png)
+
 ## Bill of material
 
 |Sl.no|Part|components|Description|Quantity|Fabrication|
@@ -16,3 +23,5 @@
 |8|Bread board|plastic and some metals|It provides the space for the connections|
 |9|power supply|Wall adapter power supply|It is 12V dc supply which works with 100-240ac|1|-|
 |10|voltage regulator|L7805|Voltage regulators get a range of voltages as its input and produces a single and steady voltage as output.|1|-|
+
+
