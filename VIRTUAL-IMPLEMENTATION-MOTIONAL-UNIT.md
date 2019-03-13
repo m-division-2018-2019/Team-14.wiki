@@ -2,6 +2,9 @@
 
 ### CIRCUIT DIAGRAM
 ![](https://github.com/m-division-2018-2019/Team-14/blob/master/motionalunit.PNG)
+
+### FLOW CHART OF MOTIONAL UNIT
+![](https://github.com/m-division-2018-2019/Team-14/blob/master/system1.png)
 ## Bill of Material
 
 |SL No.|Part name|Components|Description of the part|Quantity|Fabrication process(if needed)|
