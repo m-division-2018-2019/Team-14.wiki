@@ -1,5 +1,5 @@
 ## CONTROL UNIT
-### Owner Name :
+### Owner Name :Kanti Siddesh
  ## CIRCUIT DIAGRAM
 ![](https://github.com/m-division-2018-2019/Team-14/blob/master/gcontroll%20unit.PNG)
 
