@@ -1,5 +1,8 @@
 ## CONTROL UNIT
 ### Owner Name :Kanti Siddesh
+
+## Flow chart
+![](https://github.com/m-division-2018-2019/Team-14/blob/master/system1%20(2).png)
  ## CIRCUIT DIAGRAM
 ![](https://github.com/m-division-2018-2019/Team-14/blob/master/gcontroll%20unit.PNG)
 
