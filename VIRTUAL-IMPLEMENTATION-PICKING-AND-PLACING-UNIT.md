@@ -19,7 +19,7 @@
 |2|Servo motor|Gears and wires|It can used to rotate the robotic arm and the gripper.|4|-|
 |3|Microcontroller|arduino mega 2560|It contains everything that supports the microcontroller.It has 54 pins in it|1|-|
 |4|tranceiver|NRF24L01|It is a wireless tranceiver which works at 2.4GHz|1|-|
-|5|capacitor|100nF||1|-|
+|5|capacitor|100nF|Capacitor stores the charge when connected in the charging circuit.|1|-|
 |6|capacitor|electrolytic capacitor|They have higher capacitance.|1|-|
 |7|fastner|nut and belt|this fastens the links between the gripper.|
 |8|Bread board|plastic and some metals|It provides the space for the connections|
