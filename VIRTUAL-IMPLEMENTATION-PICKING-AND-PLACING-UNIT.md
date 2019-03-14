@@ -3,6 +3,8 @@
 
 ![](https://github.com/m-division-2018-2019/Team-14/blob/master/PICK%20AND%20PLACE%20UNIT.png)
 
+
+
 ## FLOW CHART OF PICKING AND PLACING UNIT
 
 ![](https://github.com/m-division-2018-2019/Team-14/blob/master/system3%20(1).png)
