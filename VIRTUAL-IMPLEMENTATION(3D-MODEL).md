@@ -6,7 +6,7 @@
 
 
 # FLOWCHART
-![](https://github.com/m-division-2018-2019/Team-14/blob/master/integrated.png) 
+![](https://github.com/m-division-2018-2019/Team-14/blob/master/integrated%20(1).png)
 
 
 # Bill of Materials
