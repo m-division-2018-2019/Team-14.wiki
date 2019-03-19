@@ -7,7 +7,7 @@
 
 ### FLOW CHART OF MOTIONAL UNIT
 
-![](https://github.com/m-division-2018-2019/Team-14/blob/master/system2%20(1).png)
+![](https://github.com/m-division-2018-2019/Team-14/blob/master/system2%20(1)%20(1).png)
 
 
 ### CAD DESIGN
