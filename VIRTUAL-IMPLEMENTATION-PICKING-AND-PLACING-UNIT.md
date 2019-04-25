@@ -2,7 +2,6 @@
 ### Owner Name :Karthik Desai
 ## CIRCUIT UNIT
 
-![](https://github.com/m-division-2018-2019/Team-14/blob/master/PICK%20AND%20PLACE%20UNIT.png)
 
 ![](https://github.com/m-division-2018-2019/Team-14/blob/master/robotic%20arm%203d.PNG)
 
