@@ -6,5 +6,4 @@ We have used acrylic sheet for making different links for making pick and place 
 ## INTERACTION ASPECT DETAILS:
 There is interaction between the picking and placing unit and control unit by using Bluetooth.
 
-## VIRTUAL 
-![](https://github.com/m-division-2018-2019/Team-14/blob/master/robotic%20arm%203d.PNG?raw=true)
+![](https://github.com/m-division-2018-2019/Team-14/blob/master/robotic%20arm.jpg?raw=true)
