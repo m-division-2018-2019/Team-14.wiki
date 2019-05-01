@@ -6,10 +6,9 @@
 ![](https://github.com/m-division-2018-2019/Team-14/blob/master/robotic%20arm%203d.PNG)
 
 ## FLOW CHART OF PICKING AND PLACING UNIT
-
 ![](https://github.com/m-division-2018-2019/Team-14/blob/master/system3%20(1)%20(1)%20(1).png)
-
-![](https://github.com/m-division-2018-2019/Team-14/blob/master/system4%20(1).png)
+## VIRTUAL MODEL
+![](https://github.com/m-division-2018-2019/Team-14/blob/master/picking%20and%20placing%20final.PNG?raw=true)
 ## Bill of material
 
 |Sl.no|Part|components|Description|Quantity|Fabrication|
