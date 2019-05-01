@@ -11,7 +11,7 @@
 
 
 ### CAD DESIGN
-![](https://github.com/m-division-2018-2019/Team-14/blob/master/base.PNG)
+![](https://github.com/m-division-2018-2019/Team-14/blob/master/mo.PNG?raw=true)
 
 ## Bill of Material
 
