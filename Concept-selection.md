@@ -32,7 +32,7 @@
 |Objective|Score|Justification|
 |---------|-----|-------------|
 |Dispense the object|20|Dispensing of object is very easy|
-|Agile|9|Belt mechanism movement is quicker than roller|
+|Agile|9|wheels movement is quicker than roller|
 |Good battery life|8|Complexity of Mechanism is less and feasible due to which Battery lasts long|
 |Stability|14|Very stable as compared to roller|
 
